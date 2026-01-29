@@ -1,0 +1,36 @@
+1 Station1
+12 Station12 [!]
+23 Cetinjska
+99 Kulturni centar "Milena Dravic"
+101 Ilije Garasanina [!]
+111 Station 111
+103 Station 103 [!]
+123 Faradejeva
+154 Aleksandra Karadjordjevica
+202 Novi Sad [!]
+219 Station219
+303 Station303
+312 Station312
+404 Station404
+422 Gornji grad [!]
+501 Station501
+502 Station502
+503 Station503
+504 Station504
+505 Bulevar Evrope
+506 Station506 [!]
+507 Station507
+508 Station508
+509 Station509
+510 Station510
+578 Bulevar oslobodjenja
+606 Station606
+707 Station707
+808 Trg Republike [!]
+909 Cetinjska
+1010 Station1010
+1024 Station1024
+1111 Jelene Jankovic
+1212 Momcile Bajagic Bajage [!]
+1221 Station1221
+3112 Pop Cire i Pop Spire
